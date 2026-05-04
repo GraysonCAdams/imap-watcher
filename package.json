@@ -18,7 +18,7 @@
     "nodemon": "^3.1.10",
     "object-hash": "^3.0.0",
     "tsdav": "^2.1.5",
-    "uuid": "^13.0.0"
+    "uuid": "^14.0.0"
   },
   "engines": {
     "node": ">=14"
